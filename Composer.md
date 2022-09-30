@@ -1,1 +1,0 @@
-Composer version 2.4.2 ( [[ https://getcomposer.org/download/ ]] )
