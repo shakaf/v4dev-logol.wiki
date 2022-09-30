@@ -6,7 +6,7 @@
 - [[ Composer ]]
 - [[ Framework ]]
 
-#### php
+
 #### PHP version
 The minimum version of PHP language used is **7.4**
 
