@@ -24,3 +24,24 @@ service nginx restart
 ```
 
 #### Apache Httpd Configuration
+
+Open and edit the httpd.conf file (by default the installation is in the /etc/conf/http/http.conf folder), then add the following line of code at the end of the file
+
+```
+#Separate Users & Groups
+Apache users
+Apache groups
+ServerSignature Off
+ServerTokens Prod
+RewriteEngine On
+RewriteCond %{THE_REQUEST} !HTTP/1\.1$
+RewriteRule .* - [F]
+Timeout 40
+KeepAlive Off
+```
+
+When finished, then restart the httpd service
+
+```
+service httpd restart
+```
