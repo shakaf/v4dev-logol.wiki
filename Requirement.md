@@ -5,3 +5,6 @@
 - [[ Web Server ]]
 - [[ Composer ]]
 - [[ Framework ]]
+
+
+#REDIRECT [[PHP_requirement]]
