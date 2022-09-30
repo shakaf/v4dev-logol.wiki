@@ -1,9 +1,9 @@
 ### List of requirement
 
-[PHP](#php-version)
-[Web Server](#web-server)
-[Composer](#Composer)
-[Framework](#Framework)
+- [PHP](#php-version)
+- [Web Server](#web-server)
+- [Composer](#Composer)
+- [Framework](#Framework)
 
 #### PHP version
 The minimum version of PHP language used is **7.4**
