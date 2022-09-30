@@ -1,3 +1,4 @@
+The minimum version of PHP languange used is **7.4**
 
 Version | PHP (*) | Release | Bug Fixes Until | Security Fixes Until
 -- | -- | -- | -- | --
